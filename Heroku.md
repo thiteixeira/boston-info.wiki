@@ -1,0 +1,1 @@
+Boston Info Slack Bot is deployed on [Heroku](https://dashboard.heroku.com/apps/boston-info).
